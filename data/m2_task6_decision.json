@@ -7,16 +7,43 @@
     "min_samples_leaf": 1
   },
   "feature_list": "data/model_features.json (24 columns)",
-  "recommended_review_capacity": 0.1,
+
+  "recommended_review_capacity": 0.20,
+  "secondary_review_capacity": 0.10,
+  "capacity_history": {
+    "task_6_recommendation": 0.10,
+    "task_6_reasoning": "At the top 10% the forest's advantage over the lookup table was the only one that held up under resampling. At 20% the difference crossed zero.",
+    "final_decision": 0.20,
+    "decided_by": "Challenge Advisor (Stephanie)",
+    "decided_on": "2026-12-01",
+    "final_reasoning": "Review capacity is how many claims investigators can realistically work, so it is set independently of model performance. Reviewing 20% catches more fraud in total. The 10% result is reported alongside it as a secondary number because that is where the forest's edge over the lookup table is clearest.",
+    "note": "This file originally recorded 0.10. It was updated to 0.20 on 2026-12-08 to match the notebooks and the Challenge Advisor's decision. The original recommendation is kept above so the change is visible rather than silent."
+  },
+
   "validation_1995": {
+    "note": "Trained on 1994, scored on 1995. 5,195 claims, 301 fraud. Seed 42.",
     "pr_auc": 0.1556,
     "caught_top_10": 0.3223,
-    "caught_top_20": 0.5382
+    "caught_top_20": 0.5382,
+    "seed_range_pr_auc": [0.1491, 0.1580],
+    "seed_range_caught_top_20": [0.497, 0.535],
+    "seed_note": "Seed 42 sits at the top of the 10-seed range, so the range is the fairer picture of a typical forest."
   },
+
   "lookup_baseline_1995": {
+    "note": "1994 fraud rate for each BasePolicy x Fault combination. Six rows.",
     "pr_auc": 0.1289,
     "caught_top_10": 0.2359,
     "caught_top_20": 0.4917
   },
-  "test_year_status": "1996 was scored once in Milestone 1 for the baseline logistic regression (PR-AUC 0.0947). It was not used in any Milestone 2 model selection. Reserved for one final run in November."
+
+  "rf_minus_lookup_1995": {
+    "note": "Paired bootstrap, 2,000 resamples of 1995. M3 Task 3.",
+    "pr_auc": { "gap": 0.027, "ci": [0.011, 0.052], "rf_ahead_in": 1.0 },
+    "caught_top_10": { "gap": 0.068, "ci": [0.022, 0.114], "rf_ahead_in": 0.998 },
+    "caught_top_20": { "gap": 0.046, "ci": [-0.010, 0.097], "rf_ahead_in": 0.946 },
+    "reading": "The PR-AUC and top 10% gaps are established. The top 20% gap is likely real but its interval crosses zero, so 301 fraud cases are not enough to prove it at that cutoff."
+  },
+
+  "test_year_status": "1996 was scored once in M3 Task 2, after this file and selection.md were written. No settings were changed afterward. It was also scored once in Milestone 1 for a baseline logistic regression (PR-AUC 0.0947), which was not used for model selection."
 }
