@@ -99,8 +99,8 @@ proves it:
 
 ## 🏗️ Project Overview
 
-This is an AI Studio Challenge Project, part of the Break Through Tech AI
-Program, built over three milestones from September to December 2026 by a team
+AI Studio BTT Challenge Project, built over three milestones from 
+September to December 2026 by a team
 of students working with a Challenge Advisor from the host company.
 
 The host company is **LexisNexis Risk Solutions Group**, which provides data
