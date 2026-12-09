@@ -179,6 +179,26 @@ the model's performance, and it remains an open question for the host company.
 Charts live in the notebooks. `data/m3_task4_shap_importance.png` shows what
 drives the model.
 
+### Exploratory Data Visualizations
+
+![Labeled fraud prevalence by year](data/eda_fraud_by_year.png)
+
+**Figure 1.** Observed fraud prevalence decreased from
+6.66% in 1994 to 5.22% in 1996, illustrating changes
+in the dataset over time and motivating chronological
+validation.
+
+![Monthly fraud counts across years](data/eda_monthly_fraud.png)
+
+**Figure 2.** Monthly fraud counts vary substantially
+across years. October recorded 1 labeled fraud case
+in 1994, 50 in 1995, and 19 in 1996. These inconsistent
+patterns suggest that month variables may capture
+investigation timing rather than stable fraud seasonality.
+
+*Source: data/fraud_oracle_cleaned.csv
+(15,419 claims after preprocessing).*
+
 ## 🧠 Model Development
 
 **Models compared**, all on 1994 for training and 1995 for validation:
