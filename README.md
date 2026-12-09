@@ -15,7 +15,7 @@ Solutions Group
 |---|---|---|
 | Vraj Parikh | `@parikhv04` | Feature leakage audit, feature engineering, project coordination |
 | Ayaan | `@` | Model explainability, boosting models |
-| Aryan | `@` | Random forest development and tuning, lookup-table baseline |
+| Aryan | `@Aryan158048` | Random forest development and tuning, lookup-table baseline |
 | Keyah | `@` | Exploratory data analysis, model comparison, model card |
 | Everest Ibewuike | `@Everestii` | Data cleaning, notebook review across all milestones, final test run, SHAP analysis, documentation |
 | Sean | `@` | Dataset acquisition, data cleaning, locked model specification |
