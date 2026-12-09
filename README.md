@@ -59,7 +59,7 @@ bottom.
 ```bash
 git clone https://github.com/Break-Through-Tech/LexisNexis-1A-detecting-fraudulent-insurance-claims.git
 cd LexisNexis-1A-detecting-fraudulent-insurance-claims
-pip install -r requirements.txt.
+pip install -r requirements.txt
 jupyter notebook
 ```
 
