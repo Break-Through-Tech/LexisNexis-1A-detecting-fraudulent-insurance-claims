@@ -22,8 +22,6 @@ Solutions Group
 
 ## 🎯 Project Highlights
 
-## 🎯 Project Highlights
-
 - Built a random forest that ranks auto insurance claims by fraud risk, allowing investigators to prioritize the highest-risk claims.
 - On the 1996 test dataset, reviewing the top 20% of claims captured **46.9% of all labeled fraud**, finding 100 of 213 cases in 816 reviews — approximately **2.4 times** what random review would find.
 - Identified 12 more fraud cases than logistic regression and approximately 15 more than a simple two-column lookup-table baseline within the same review budget.
