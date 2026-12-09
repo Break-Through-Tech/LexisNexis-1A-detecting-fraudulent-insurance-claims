@@ -22,23 +22,13 @@ Solutions Group
 
 ## 🎯 Project Highlights
 
-- Built a random forest that ranks auto insurance claims by fraud risk, so a
-  review team works the highest-risk claims first instead of picking at random.
-- On a completely held-out test year, reviewing the top 20% of claims found
-  **46.9% of all fraud**, which is 100 of 213 cases in 816 reviews, roughly
-  **2.4 times** what random review would find.
-- Beat a deliberately simple two-column baseline by **7.2 percentage points**,
-  a difference that holds up in 98.4% of 2,000 bootstrap re-draws, and beat
-  logistic regression on the same 24 columns by 12 fraud cases.
-- Found that two of the dataset's columns, the accident month and the claim
-  month, record **when investigations happened rather than when fraud
-  happened**. Removing them was the single largest improvement of the project,
-  worth more than the entire difference between model types.
-- Found that claims with a **blank age field** get flagged at nearly twice the
-  rate of other claims while being roughly four times less likely to be fraud,
-  a data-entry artifact that costs about 3% of the review budget.
-- Documented every limitation, including a column that may be leakage, in a
-  [model card](model_card.md) written for a reader who did not build the model.
+## 🎯 Project Highlights
+
+- Built a random forest that ranks auto insurance claims by fraud risk, allowing investigators to prioritize the highest-risk claims.
+- On the 1996 test dataset, reviewing the top 20% of claims captured **46.9% of all labeled fraud**, finding 100 of 213 cases in 816 reviews — approximately **2.4 times** what random review would find.
+- Identified 12 more fraud cases than logistic regression and approximately 15 more than a simple two-column lookup-table baseline within the same review budget.
+- Identified potential temporal data leakage in the accident and claim month variables. Removing both improved validation performance more than switching between model types.
+- Discovered that claims with missing age information were flagged at nearly twice the rate of other claims despite being roughly four times less likely to be labeled fraudulent, highlighting the importance of data quality, fairness, and model limitations.
 
 ## 👩🏽‍💻 Setup and Installation
 
