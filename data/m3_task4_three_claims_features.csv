@@ -1,0 +1,4 @@
+row,case,WeekOfMonth,DayOfWeek,WeekOfMonthClaimed,DayOfWeekClaimed,Make,VehicleCategory,VehiclePrice,AgeOfVehicle,NumberOfCars,AccidentArea,Fault,Sex,MaritalStatus,Age,Age_missing,AgeOfPolicyHolder,BasePolicy,Deductible,DriverRating,AgentType,Days_Policy_Accident,Days_Policy_Claim,PastNumberOfClaims,ClaimLagMonths
+15299,caught,2,Monday,3,Monday,Pontiac,Sedan,less than 20000,7 years,1 vehicle,Urban,Third Party,Male,Married,41.0,0,36 to 40,All Perils,500,4,External,more than 30,more than 30,none,0
+13702,false_alarm,4,Wednesday,1,Tuesday,Honda,Sedan,more than 69000,new,1 vehicle,Urban,Policy Holder,Male,Single,,1,16 to 17,All Perils,400,1,External,more than 30,more than 30,none,1
+11361,missed,2,Friday,1,Wednesday,Chevrolet,Sport,20000 to 29000,more than 7,1 vehicle,Urban,Policy Holder,Male,Married,64.0,0,51 to 65,Liability,400,2,External,more than 30,more than 30,more than 4,1
