@@ -23,7 +23,7 @@ Solutions Group
 ## 🎯 Project Highlights
 
 - Built a random forest that ranks auto insurance claims by fraud risk, allowing investigators to prioritize the highest-risk claims.
-- On the 1996 test dataset, reviewing the top 20% of claims captured **46.9% of all labeled fraud**, finding 100 of 213 cases in 816 reviews — approximately **2.4 times** what random review would find.
+- On the 1996 test dataset, reviewing the top 20% of claims captured **46.9% of all labeled fraud**, finding 100 of 213 cases in 816 reviews, which is approximately **2.4 times** what random review would find.
 - Identified 12 more fraud cases than logistic regression and approximately 15 more than a simple two-column lookup-table baseline within the same review budget.
 - Identified potential temporal data leakage in the accident and claim month variables. Removing both improved validation performance more than switching between model types.
 - Discovered that claims with missing age information were flagged at nearly twice the rate of other claims despite being roughly four times less likely to be labeled fraudulent, highlighting the importance of data quality, fairness, and model limitations.
