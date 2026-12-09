@@ -13,7 +13,7 @@ Solutions Group
 
 | Name | GitHub Handle | Contribution |
 |---|---|---|
-| Vraj Parikh | `@` | Feature leakage audit, feature engineering, project coordination |
+| Vraj Parikh | `@parikhv04` | Feature leakage audit, feature engineering, project coordination |
 | Ayaan | `@` | Model explainability, boosting models |
 | Aryan | `@` | Random forest development and tuning, lookup-table baseline |
 | Keyah | `@` | Exploratory data analysis, model comparison, model card |
