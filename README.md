@@ -18,7 +18,7 @@ Solutions Group
 | Aryan | `@Aryan158048` | Random forest development and tuning, lookup-table baseline |
 | Keyah | `@keyahraje` | Exploratory data analysis, model comparison, model card |
 | Everest Ibewuike | `@Everestii` | Data cleaning, notebook review across all milestones, final test run, SHAP analysis, documentation |
-| Sean | `@` | Dataset acquisition, data cleaning, locked model specification |
+| Sean | `@Seangnav` | Dataset acquisition, data cleaning, locked model specification |
 
 ## 🎯 Project Highlights
 
